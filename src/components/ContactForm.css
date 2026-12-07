@@ -1,0 +1,222 @@
+/* src/components/ContactForm.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap');
+
+/* --- MAIN PAGE BACKGROUND --- */
+.contact-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f5f7fa;
+  padding: 20px; /* Reduced padding */
+  font-family: 'Inter', sans-serif;
+  box-sizing: border-box;
+}
+
+/* --- SPLIT CONTAINER (Compact Card) --- */
+.contact-container {
+  display: flex;
+  width: 100%;
+  max-width: 850px; /* Width kam ki taake chota dikhe */
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* --- LEFT PANEL (Info) --- */
+.contact-info {
+  flex: 0.8; /* Thora narrow kiya */
+   /* Same Logic/Color */
+  background: #0C4EA2;
+  color: white;
+  padding: 30px; /* Padding kam ki */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.info-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px; /* Font size chota kiya */
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.info-sub {
+  font-size: 13px;
+  line-height: 1.5;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.info-details {
+  margin-top: auto;
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.info-row .icon {
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+/* --- RIGHT PANEL (Form) --- */
+.contact-form-wrapper {
+  flex: 1.2;
+  padding: 30px; /* Padding kam ki taake height kam ho */
+  background-color: white;
+}
+
+.form-header h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 5px;
+  margin-top: 0;
+}
+
+.form-header p {
+  color: #666;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* --- FORM GRID --- */
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px; /* Gap kam kiya */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width,
+.consent-section,
+.status-msg,
+.submit-btn {
+  grid-column: span 2;
+}
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #344054;
+  margin-bottom: 5px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px 12px; /* Input ki height kam ki */
+  border: 1px solid #d0d5dd;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #101828;
+  background: #ffffff;
+  transition: all 0.2s;
+  box-sizing: border-box; /* Fix for width issues */
+}
+
+.form-input:focus {
+  border-color:  #0C4EA2;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 150, 136, 0.1);
+}
+
+textarea.form-input {
+  resize: none;
+  min-height: 70px; /* Textarea height kam ki */
+}
+
+/* --- CONSENT SECTION --- */
+.consent-section {
+  margin-top: 5px;
+}
+
+.consent-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.consent-box input {
+  margin: 0;
+  accent-color:#0C4EA2;
+  cursor: pointer;
+}
+
+.consent-box label {
+  font-size: 11px;
+  color: #667085;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+/* --- BUTTON --- */
+.submit-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #0C4EA2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.submit-btn:hover {
+  background-color: #0C4EA2;
+   transform: translateY(-2px);
+}
+
+/* --- STATUS MESSAGES --- */
+.status-msg {
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  text-align: center;
+}
+.status-msg.success { background-color: #d1fae5; color: #0C4EA2; }
+.status-msg.error { background-color: #fee2e2; color: #991b1b; }
+
+/* --- RESPONSIVE (Mobile) --- */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    max-width: 100%;
+  }
+  
+  .contact-info {
+    padding: 20px;
+    flex: none; /* Auto height based on content */
+  }
+  
+  .contact-form-wrapper {
+    padding: 20px;
+  }
+
+  .contact-form {
+    grid-template-columns: 1fr; /* Mobile pe ek ke neeche ek */
+    gap: 15px;
+  }
+  
+  .form-group.full-width,
+  .consent-section,
+  .submit-btn {
+    grid-column: span 1;
+  }
+  
+  .submit-btn {
+    width: 100%;
+  }
+}

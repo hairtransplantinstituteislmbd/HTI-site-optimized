@@ -1,0 +1,798 @@
+/* =========================================
+   FELLOWSHIP PAGE
+========================================= */
+
+.fellowship-page {
+  width: 100%;
+  background: #ffffff;
+  color: #222;
+  font-family: 'Lato', sans-serif;
+  overflow: hidden;
+}
+
+
+/* =========================================
+   HERO IMAGE
+========================================= */
+
+.fellowship-hero {
+  top: 20px;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.fellowship-hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 785px;
+  object-fit: cover;
+}
+
+/* =========================================
+   HERO BUTTONS (SPLIT POSITIONING)
+========================================= */
+
+/* 1. Apply Button: Top Center (Logo se thoda aage/neche) */
+
+.hero-apply-button {
+  position: absolute;
+  top: 7%;
+  left: 45%;
+  transform: translateX(-50%);
+  z-index: 5;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 190px;
+  padding: 14px 25px;
+
+  /* CTA BUTTON STYLE */
+  background: rgba(12, 78, 162, 0.08);
+  color: #0C4EA2;
+
+  border: 1px solid rgba(12, 78, 162, 0.25);
+  border-radius: 6px;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+
+/* =========================================
+   HOVER
+========================================= */
+
+.hero-apply-button:hover {
+  background: #0C4EA2;
+  color: #ffffff;
+
+  border-color: #0C4EA2;
+
+  transform: translate(-50%, -2px);
+
+  box-shadow: 0 8px 22px rgba(12, 78, 162, 0.18);
+}
+
+/* 2. Official ISHRS Button: Bottom Left Side */
+.hero-ishrs-button {
+  position: absolute;
+  bottom: 40px;
+  left: 45%; /* Center se left side par shift karne ke liye ise kam kiya hai */
+  transform: translateX(-50%);
+  z-index: 5;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 190px;
+  padding: 14px 25px;
+  /* CTA BUTTON STYLE */
+  background: rgba(12, 78, 162, 0.08);
+  color: #0C4EA2;
+
+  border: 1px solid rgba(12, 78, 162, 0.25);
+  border-radius: 6px;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.hero-ishrs-button:hover {
+   background: #0C4EA2;
+  color: #ffffff;
+
+  border-color: #0C4EA2;
+
+  transform: translate(-50%, -2px);
+
+  box-shadow: 0 8px 22px rgba(12, 78, 162, 0.18);
+}
+
+
+
+
+/* =========================================
+   COMMON SECTION
+========================================= */
+
+.fellowship-section {
+  padding: 100px 20px;
+  background: #ffffff;
+}
+
+.light-section {
+  background: #f7f9f9;
+}
+
+.fellowship-container {
+  width: 90%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.narrow-container {
+  max-width: 900px;
+}
+
+.section-label {
+  display: inline-block;
+
+  color: #0c4ea2;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 16px;
+}
+
+.fellowship-section h2 {
+  margin: 0 0 28px;
+
+  color: #111;
+
+  font-size: 42px;
+  line-height: 1.25;
+
+  font-weight: 700;
+}
+
+.fellowship-section p {
+  max-width: 920px;
+
+  margin: 0 0 20px;
+
+  color: #555;
+
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+
+/* =========================================
+   OFFICIAL ISHRS BUTTON
+========================================= */
+
+.official-ishrs-wrapper {
+  margin-top: 30px;
+}
+
+.ishrs-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 14px 28px;
+
+  border: 1px solid #0c4ea2;
+
+  background: #0c4ea2;
+
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  border-radius: 4px;
+
+  transition: all 0.3s ease;
+}
+
+.ishrs-button:hover {
+  background: white;
+  color: #0c4ea2;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(12, 78, 162, 0.15);
+}
+
+
+/* =========================================
+   PROGRAM HIGHLIGHTS
+========================================= */
+
+.program-highlights {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 25px;
+
+  margin-top: 55px;
+}
+
+.program-highlight {
+  display: flex;
+
+  gap: 25px;
+
+  padding: 30px;
+
+  background: #f7f9f9;
+
+  border-left: 3px solid #0c4ea2;
+}
+
+.highlight-number {
+  color: #d71920;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  min-width: 25px;
+}
+
+.program-highlight h3 {
+  margin: 0 0 10px;
+
+  color: #222;
+
+  font-size: 20px;
+}
+
+.program-highlight p {
+  margin: 0;
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   DIRECTOR SECTION
+========================================= */
+
+.director-section {
+  background: #0c4ea2;
+  color: white;
+}
+
+.director-section .section-label {
+  color: #ffffff;
+}
+
+.director-section h2 {
+  color: white;
+}
+
+.director-section p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+
+/* =========================================
+   TRAINING CARDS
+========================================= */
+
+.fellowship-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 22px;
+
+  margin-top: 50px;
+}
+
+.fellowship-card {
+  padding: 35px 30px;
+
+  background: white;
+
+  border: 1px solid #e5eeee;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.fellowship-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.card-number {
+  color: #0c4ea2;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 20px;
+}
+
+.fellowship-card h3 {
+  margin: 0 0 15px;
+
+  color: #222;
+
+  font-size: 21px;
+}
+
+.fellowship-card p {
+  margin: 0;
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   PROGRAM STRUCTURE
+========================================= */
+
+.structure-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+
+  margin: 55px 0 35px;
+}
+
+.structure-item {
+  padding: 35px 25px;
+
+  text-align: center;
+
+  border: 1px solid #e2eeee;
+
+  background: #ffffff;
+}
+
+.structure-item strong {
+  display: block;
+
+  color: #d71920;
+
+  font-size: 42px;
+
+  line-height: 1;
+
+  margin-bottom: 15px;
+}
+
+.structure-item span {
+  display: block;
+
+  color: #555;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+.structure-note {
+  max-width: 850px !important;
+
+  margin: 0 auto !important;
+
+  text-align: center;
+
+  font-size: 14px !important;
+
+  color: #777 !important;
+}
+
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.fellowship-cta {
+  padding: 100px 20px;
+
+  text-align: center;
+
+  background: rgba(244, 251, 251, 0.72);
+
+  color: #0C4EA2;
+
+  border-top: 1px solid rgba(12, 78, 162, 0.08);
+  border-bottom: 1px solid rgba(12, 78, 162, 0.08);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+
+/* =========================================
+   CTA CONTAINER
+========================================= */
+
+.fellowship-cta .fellowship-container {
+  max-width: 850px;
+
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   CTA SMALL LABEL
+========================================= */
+
+.fellowship-cta span {
+  display: block;
+
+  margin-bottom: 20px;
+
+  color: #D71920;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 3px;
+}
+
+
+/* =========================================
+   CTA HEADING
+========================================= */
+
+.fellowship-cta h2 {
+  margin: 0 0 22px;
+
+  color: #0C4EA2;
+
+  font-size: 42px;
+
+  line-height: 1.3;
+
+  font-weight: 700;
+}
+
+
+/* =========================================
+   CTA DESCRIPTION
+========================================= */
+
+.fellowship-cta p {
+  max-width: 760px;
+
+  margin: 0 auto 30px;
+
+  color: #52616b;
+
+  font-size: 17px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   CTA BUTTONS CONTAINER
+========================================= */
+
+.cta-buttons {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 14px;
+
+  flex-wrap: wrap;
+
+  margin-top: 10px;
+}
+
+
+/* =========================================
+   CTA APPLY BUTTON
+========================================= */
+
+.cta-apply-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-width: 150px;
+
+  padding: 14px 28px;
+
+  background: rgba(12, 78, 162, 0.08);
+
+  color: #0C4EA2;
+
+  border: 1px solid rgba(12, 78, 162, 0.25);
+
+  border-radius: 6px;
+
+  text-decoration: none;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  backdrop-filter: blur(10px);
+
+  -webkit-backdrop-filter: blur(10px);
+}
+
+
+/* =========================================
+   CTA BUTTON HOVER
+========================================= */
+
+.cta-apply-button:hover {
+  background: #0C4EA2;
+
+  color: #ffffff;
+
+  border-color: #0C4EA2;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 22px rgba(12, 78, 162, 0.18);
+}
+
+
+/* =========================================
+   CTA BUTTON ACTIVE
+========================================= */
+
+.cta-apply-button:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================
+   CTA BUTTON FOCUS
+========================================= */
+
+.cta-apply-button:focus-visible {
+  outline: 2px solid #D71920;
+
+  outline-offset: 3px;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .fellowship-cta {
+    padding: 75px 20px;
+  }
+
+  .fellowship-cta h2 {
+    font-size: 32px;
+  }
+
+  .fellowship-cta p {
+    font-size: 16px;
+
+    line-height: 1.7;
+  }
+
+  .cta-buttons {
+    gap: 12px;
+  }
+
+  .cta-apply-button {
+    padding: 13px 24px;
+
+    font-size: 12px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .fellowship-cta {
+    padding: 60px 16px;
+  }
+
+  .fellowship-cta h2 {
+    font-size: 28px;
+  }
+
+  .fellowship-cta span {
+    font-size: 10px;
+
+    letter-spacing: 2px;
+  }
+
+  .fellowship-cta p {
+    font-size: 15px;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .cta-apply-button {
+    width: 100%;
+
+    max-width: 240px;
+  }
+}
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 1000px) {
+
+  .fellowship-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media screen and (max-width: 768px) {
+
+  .fellowship-hero-image {
+    min-height: 360px;
+    object-fit: cover;
+  }
+
+  .fellowship-hero-buttons {
+    bottom: 20px;
+
+    width: 100%;
+
+    padding: 0 15px;
+
+    box-sizing: border-box;
+  }
+
+  .hero-apply-button,
+  .hero-ishrs-button {
+    min-width: 0;
+
+    padding: 12px 17px;
+
+    font-size: 11px;
+  }
+
+
+  .fellowship-section {
+    padding: 70px 20px;
+  }
+
+  .fellowship-section h2 {
+    font-size: 32px;
+  }
+
+  .fellowship-section p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+
+  .program-highlights {
+    grid-template-columns: 1fr;
+  }
+
+
+  .fellowship-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .structure-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .fellowship-cta {
+    padding: 70px 20px;
+  }
+
+  .fellowship-cta h2 {
+    font-size: 32px;
+  }
+
+}
+
+
+@media screen and (max-width: 480px) {
+
+  .fellowship-hero-image {
+    min-height: 300px;
+  }
+
+  .fellowship-hero-buttons {
+    flex-direction: column;
+
+    bottom: 15px;
+
+    gap: 8px;
+  }
+
+  .hero-apply-button,
+  .hero-ishrs-button {
+    width: 210px;
+  }
+
+
+  .fellowship-section h2 {
+    font-size: 28px;
+  }
+
+
+  .program-highlight {
+    padding: 25px 20px;
+  }
+
+
+  .fellowship-card {
+    padding: 28px 22px;
+  }
+
+}

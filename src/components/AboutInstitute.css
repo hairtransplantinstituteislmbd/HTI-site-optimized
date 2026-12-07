@@ -1,0 +1,290 @@
+/* src/components/AboutInstitute.css */
+
+.about-institute-section {
+  background-color: #f4f4f4;
+
+  padding: 90px 5%;
+
+  color: #bababa;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.ai-container {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  display: flex;
+
+  gap: 70px;
+
+  align-items: center;
+}
+
+
+/* =========================================
+   LEFT IMAGE COLUMN
+========================================= */
+
+.ai-image-col {
+  flex: 0 0 390px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.ai-image-col img {
+  width: 100%;
+
+  height: 460px;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  border-radius: 8px;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+
+  display: block;
+}
+
+
+/* =========================================
+   RIGHT TEXT COLUMN
+========================================= */
+
+.ai-text-col {
+  flex: 1;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.ai-heading {
+  font-family: 'Playfair Display', serif;
+
+  font-size: 46px;
+
+  font-weight: 400;
+
+  margin: 0 0 22px;
+
+  color: #222;
+
+  line-height: 1.15;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.ai-desc {
+  font-family: 'Lato', sans-serif;
+
+  font-size: 17px;
+
+  line-height: 1.75;
+
+  color: #444;
+
+  margin: 0 0 22px;
+
+  text-align: left;
+}
+
+
+/* =========================================
+   LIST
+========================================= */
+
+.ai-list {
+  list-style-type: disc;
+
+  padding-left: 22px;
+
+  margin: 0 0 25px;
+}
+
+.ai-list li {
+  font-family: 'Lato', sans-serif;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  color: #333;
+
+  margin-bottom: 12px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   CONTACT TEXT
+========================================= */
+
+.ai-contact-text {
+  font-family: 'Lato', sans-serif;
+
+  font-size: 16px;
+
+  line-height: 1.7;
+
+  color: #444;
+
+  margin: 0;
+}
+
+
+/* =========================================
+   LINKS
+========================================= */
+
+.ai-link {
+  color: #0C4EA2;
+
+  text-decoration: none;
+
+  border-bottom: 1px solid #0C4EA2;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+.ai-link:hover {
+  background-color: #D71920;
+
+  color: white;
+
+  border-bottom-color: #D71920;
+}
+
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media screen and (max-width: 900px) {
+
+  .about-institute-section {
+    padding: 70px 20px;
+  }
+
+  .ai-container {
+    flex-direction: column;
+
+    gap: 45px;
+
+    align-items: center;
+
+    text-align: center;
+  }
+
+  .ai-image-col {
+    flex: none;
+
+    width: 100%;
+
+    max-width: 420px;
+  }
+
+  .ai-image-col img {
+    width: 100%;
+
+    height: 430px;
+  }
+
+  .ai-text-col {
+    width: 100%;
+
+    max-width: 800px;
+
+    align-items: center;
+  }
+
+  .ai-heading {
+    font-size: 38px;
+  }
+
+  .ai-desc {
+    text-align: center;
+  }
+
+  .ai-list {
+    text-align: left;
+
+    display: inline-block;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+  .about-institute-section {
+    padding: 55px 18px;
+  }
+
+  .ai-container {
+    gap: 35px;
+  }
+
+  .ai-image-col {
+    max-width: 340px;
+  }
+
+  .ai-image-col img {
+    height: 380px;
+
+    border-radius: 6px;
+  }
+
+  .ai-heading {
+    font-size: 32px;
+
+    margin-bottom: 18px;
+  }
+
+  .ai-desc {
+    font-size: 15px;
+
+    line-height: 1.7;
+  }
+
+  .ai-list li {
+    font-size: 15px;
+
+    margin-bottom: 10px;
+  }
+
+  .ai-contact-text {
+    font-size: 15px;
+  }
+}

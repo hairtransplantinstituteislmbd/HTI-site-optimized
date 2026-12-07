@@ -1,0 +1,102 @@
+/* src/components/Footer.css */
+
+/* --- TOP SECTION --- */
+.footer-top {
+  background-color: white;
+  padding: 60px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.footer-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: #222;
+  margin: 0;
+}
+
+/* Social Icons Row */
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+
+/* The Circle Wrapper */
+.icon-circle {
+  width: 50px;
+  height: 50px;
+
+  /* BLUE BORDER */
+  border: 2px solid #0C4EA2;
+
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* BLUE ICON */
+  color: #0C4EA2;
+
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+/* HOVER BLUE */
+.icon-circle:hover {
+  background-color: #0C4EA2;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* --- BOTTOM SECTION --- */
+.footer-bottom {
+  background-color: #f2f2f2;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Lato', sans-serif;
+  color: #555;
+  border-top: 1px solid #e0e0e0;
+}
+
+.disclaimer {
+  font-size: 13px;
+  max-width: 900px;
+  margin: 0 auto 25px;
+  line-height: 1.5;
+  color: #666;
+}
+
+.copyright {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.footer-nav {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Links Styling */
+.footer-link {
+  /* BLUE */
+  color: #0C4EA2;
+
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+/* RED HOVER */
+.footer-link:hover {
+  text-decoration: underline;
+  color: #D71920;
+}
+
+/* --- RESPONSIVE --- */
+@media screen and (max-width: 600px) {
+  .footer-heading {
+    font-size: 32px;
+  }
+}

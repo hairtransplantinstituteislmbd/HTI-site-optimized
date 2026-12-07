@@ -1,0 +1,201 @@
+/* src/components/FeaturedProcedures.css */
+
+.procedures-section {
+  background-color: #222; /* Dark Background */
+  color: white;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.procedures-container {
+  display: flex;
+  max-width: 1400px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+/* --- LEFT SIDE --- */
+
+.proc-text-col {
+  flex: 1;
+  padding: 0 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.proc-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 56px;
+  margin-bottom: 40px;
+  color: #fff;
+  font-weight: 400;
+}
+
+/* Grid for Links */
+
+/* ================= PROCEDURE LIST ================= */
+
+.proc-links {
+  display: flex;
+  gap: 70px;
+
+  margin-bottom: 60px;
+  padding-bottom: 40px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.proc-list {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.proc-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.bullet {
+  color: white;
+  font-size: 20px;
+  line-height: 1.5;
+  flex-shrink: 0;
+}
+
+.proc-link {
+  color: #ddd;
+  text-decoration: none;
+
+  font-family: 'Lato', sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
+  transition: 0.3s;
+}
+
+.proc-link:hover {
+  color: #0C4EA2;
+  border-color: #0C4EA2;
+}
+
+/* --- TESTIMONIAL --- */
+
+.testi-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.testi-quote {
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #ccc;
+  margin-bottom: 15px;
+  font-style: italic;
+  max-width: 600px;
+}
+
+.testi-author {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+/* YELLOW STARS - SAME */
+.testi-stars {
+  color: #f5b301;
+  letter-spacing: 2px;
+  font-size: 20px;
+}
+
+/* BUTTONS */
+
+.testi-buttons-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.proc-btn {
+  background-color: #0C4EA2; /* SAME TEAL */
+  color: #000; /* SAME BLACK TEXT */
+  border: none;
+  padding: 15px 30px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s, background 0.2s;
+}
+
+/* ONLY BUTTON HOVER BLUE */
+.proc-btn:hover {
+  background-color: #0C4EA2;
+  transform: translateY(-2px);
+}
+
+.btn-icon {
+  font-size: 18px;
+}
+
+/* --- RIGHT SIDE IMAGE --- */
+
+.proc-img-col {
+  flex: 1;
+  min-height: 600px;
+  position: relative;
+  align-items: center;
+}
+
+.proc-img-col img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: brightness(0.8);
+  border-radius: 5%;
+}
+
+/* --- MOBILE RESPONSIVE --- */
+@media screen and (max-width: 900px) {
+
+  .procedures-container {
+    flex-direction: column;
+  }
+
+  .proc-text-col {
+    padding: 50px 5%;
+  }
+
+  .proc-links {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .proc-list {
+    gap: 16px;
+  }
+
+  .testi-heading {
+    font-size: 36px;
+  }
+
+  .proc-img-col {
+    height: 400px;
+    min-height: auto;
+  }
+}

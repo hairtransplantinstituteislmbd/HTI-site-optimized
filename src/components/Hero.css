@@ -1,0 +1,211 @@
+ /* src/components/Hero.css */
+
+.hero-section {
+  position: relative;
+  background-color: #0f0f0f;
+
+  background-size: cover;
+  background-position: center bottom;
+  background-blend-mode: luminosity;
+  color: white;
+
+  min-height: 500px;
+  height: auto;
+
+  display: flex;
+  align-items: center;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.container {
+  position: relative;
+  display: flex;
+  width: 86%;
+  max-width: 1600px;
+  margin: 0 auto;
+  align-items: center;
+  height: 100%;
+  min-height: 500px;
+}
+
+/* --- TEXT SECTION --- */
+.hero-text {
+  flex: 1;
+  max-width: 700px;
+  z-index: 2;
+  margin-top: 0;
+}
+
+.hero-text h4 {
+  color: #fff7f7;
+  font-size: 18px;
+  letter-spacing: 1px;
+  font-weight: 500;
+  margin-bottom: 0px;
+  text-transform: uppercase;
+  font-family: 'Lato', sans-serif;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 60px;
+  line-height: 1.1;
+  margin-top: 0;
+  padding-top: 10px;
+  margin-bottom: 30px;
+  font-weight: 400;
+  color: rgb(255, 251, 251);
+}
+
+.features-row {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.feature {
+  font-size: 16px;
+  line-height: 1.4;
+  color: #ddd;
+  font-weight: 400;
+  font-family: 'Lato', sans-serif;
+}
+
+.feature span {
+  display: block;
+}
+
+/* BLUE */
+.border-left {
+  border-left: 1px solid #0C4EA2;
+  padding-left: 30px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* --- BUTTON --- */
+.btn-teal {
+  background: linear-gradient(90deg, #0C4EA2 0%, #0C4EA2 100%);
+  color: white;
+  border: none;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+
+  padding: 0 30px;
+  min-width: 180px;
+  height: 70px;
+  border-radius: 4px;
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  font-family: 'Lato', sans-serif;
+
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(12, 78, 162, 0.2);
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.btn-call {
+  gap: 10px;
+}
+
+.btn-call svg {
+  width: 34px;
+  height: 34px;
+  stroke: white;
+  stroke-width: 2.5px;
+  display: block;
+}
+
+/* RED HOVER */
+.btn-teal:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(215, 25, 32, 0.35);
+  filter: brightness(1.05);
+  background: #D71920;
+  color: white;
+}
+
+/* --- IMAGE SECTION --- */
+.hero-image {
+  position: absolute;
+  bottom: 0px;
+  right: 20px;
+  height: 115%;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero-image img {
+  height: 100%;
+  width: auto;
+  min-width: 450px;
+  object-fit: contain;
+  filter: drop-shadow(-15px 5px 25px rgba(0,0,0,0.4));
+  transform: scale(1.05);
+}
+
+/* --- RESPONSIVE --- */
+@media screen and (max-width: 1000px) {
+  .hero-section {
+    min-height: auto;
+    padding: 50px 0;
+    height: auto;
+  }
+
+  .container {
+    flex-direction: column;
+    width: 85%;
+    align-items: center;
+    position: static;
+  }
+
+  .hero-text {
+    text-align: center;
+    padding-right: 0;
+    margin-bottom: 30px;
+    max-width: 100%;
+  }
+
+  .features-row {
+    justify-content: center;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-teal {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .hero-image {
+    position: relative;
+    height: auto;
+    width: 100%;
+    right: auto;
+    bottom: auto;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: -50px;
+  }
+
+  .hero-image img {
+    height: auto;
+    max-height: 400px;
+  }
+}
